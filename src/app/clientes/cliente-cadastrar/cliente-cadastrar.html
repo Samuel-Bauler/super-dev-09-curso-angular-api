@@ -1,0 +1,16 @@
+<label for="nome">Nome</label>
+<input type="text" [(ngModel)]="cliente().nome" 
+    id="nome" placeholder="Digite o nome do cliente">
+
+<label for="email">email</label>
+<input type="email" [(ngModel)]="cliente().email" 
+id="email" placeholder="Digite a quantidade de email do cliente">
+
+<label for="telefone">telefone</label>
+<input type="tel" [(ngModel)]="cliente().telefone" 
+id="" placeholder="Digite o telefone do cliente">
+
+
+
+
+<button (click)="salvar()">Salvar</button>

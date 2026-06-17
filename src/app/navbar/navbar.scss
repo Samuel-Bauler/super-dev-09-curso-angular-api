@@ -1,55 +1,90 @@
 .navbar {
-    background-color: #6d28d9;
-    color: white;
-    padding: 16px 32px;
-    box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4rem;
+  height: 140px;
+  background: #0d0d14;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  position: relative;
 
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(139, 92, 246, 0.6),
+      rgba(99, 179, 237, 0.5),
+      transparent
+    );
+  }
+
+  .navbar-logo {
+    a {
+      text-decoration: none;
+      font-size: 32px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      &::before {
+        content: '';
+        display: inline-block;
+        width: 64px;
+        height: 64px;
+        border-radius: 18px;
+        flex-shrink: 0;
+      }
+
+      &.ativo { color: #fff; }
+    }
+  }
+
+  .navbar-links {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 6px;
 
-    width: 100%;
-    max-width: 100%;
-}
+    a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.45);
+      padding: 14px 24px;
+      border-radius: 10px;
+      white-space: nowrap;
+      position: relative;
+      transition: color 0.18s, background 0.18s;
 
-.navbar-logo a {
-    color: white;
-    text-decoration: none;
-    font-size: 22px;
-    font-weight: bold;
-    padding: 8px 12px;
-    border-radius: 6px;
-    transition: 0.3s;
-}
+      &:hover {
+        color: rgba(255, 255, 255, 0.9);
+        background: rgba(255, 255, 255, 0.06);
+      }
 
-.navbar-logo a:hover {
-    background-color: rgba(255, 255, 255, 0.18);
-}
+      &.ativo {
+        color: #a78bfa;
+        background: rgba(124, 58, 237, 0.15);
 
-.navbar-logo a.ativo {
-    background-color: white;
-    color: #6d28d9;
-}
-
-.navbar-links {
-    display: flex;
-    gap: 16px;
-}
-
-.navbar-links a {
-    color: white;
-    text-decoration: none;
-    font-size: 16px;
-    padding: 8px 14px;
-    border-radius: 6px;
-    transition: 0.3s;
-}
-
-.navbar-links a:hover {
-    background-color: rgba(255, 255, 255, 0.18);
-}
-
-.navbar-links a.ativo {
-    background-color: white;
-    color: #6d28d9;
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: -43px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 32px;
+          height: 3px;
+          background: #7c3aed;
+          border-radius: 3px 3px 0 0;
+        }
+      }
+    }
+  }
 }

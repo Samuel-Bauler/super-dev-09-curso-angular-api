@@ -2,6 +2,6 @@
 export interface ProdutoModel{
     id: string;
     nome: string;
-    preco: number | null;
     estoque: number | null;
+    preco: number | null;
 }
