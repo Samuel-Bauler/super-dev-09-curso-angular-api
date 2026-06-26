@@ -9,7 +9,7 @@ import { ClienteListar } from './clientes/cliente-listar/cliente-listar';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,RouterLink, BoasVindas, CidadeBlumenau, CidadeIndaial, Navbar, ClienteCadastrar, ClienteListar],
+  imports: [RouterOutlet,Navbar, ],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

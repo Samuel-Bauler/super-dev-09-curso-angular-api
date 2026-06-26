@@ -8,6 +8,9 @@ import { ProdutoEditar } from './produtos/produto-editar/produto-editar';
 import { ClienteCadastrar } from './clientes/cliente-cadastrar/cliente-cadastrar';
 import { ClienteEditar } from './clientes/cliente-editar/cliente-editar';
 import { ClienteListar } from './clientes/cliente-listar/cliente-listar';
+import { TarefaCadastrar } from './tarefas/tarefa-cadastrar/tarefa-cadastrar';
+import { TarefaListar } from './tarefas/tarefa-listar/tarefa-listar';
+import { TarefaEditar } from './tarefas/tarefa-editar/tarefa-editar';
 
 export const routes: Routes = [
     { path: "cidade/blumenau", loadComponent: () => CidadeBlumenau},
@@ -19,4 +22,7 @@ export const routes: Routes = [
     { path: "clientes/editar/:id", loadComponent: () => ClienteEditar},
     { path: "clientes", loadComponent: () => ClienteListar},
     { path: "cliente/cadastrar", loadComponent: () =>  ClienteCadastrar},
+    { path: "tarefas/cadastrar", loadComponent: () => TarefaCadastrar },
+    { path: "tarefas", loadComponent: () => TarefaListar },
+    { path: "tarefas/editar/:id", loadComponent: () => TarefaEditar },
 ];
